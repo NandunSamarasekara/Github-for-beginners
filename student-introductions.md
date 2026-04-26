@@ -21,7 +21,7 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 - **Location:** F1402
 - **Background:** Gituh COpilot dev day
 - **Learning Goals:** To 
-- **Fun Fact:** The earth is round but the heal of a shoe is flat due thanks to lim
+- **Fun Fact:** The earth is round but the heal of a shoe is flat thanks to lim
 - **Date Added:** 4/26/2026
 
 
